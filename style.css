@@ -1685,3 +1685,234 @@ html[dir="rtl"] .section-heading {
     animation-iteration-count: 1 !important;
   }
 }
+
+
+/* =====================================================
+   GLOBEXA — CODE 14
+   MENU DARK PREMIUM
+   Couleurs officielles conservées
+   ===================================================== */
+
+/* Fond général */
+:root {
+  --background: #061d35;
+  --surface: #092746;
+  --text: #ffffff;
+  --muted: #c2d0df;
+  --border: rgba(255,255,255,.14);
+}
+
+/* En-tête */
+.header {
+  background: #092746;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  color: #ffffff;
+}
+
+.header-action {
+  color: #ffffff;
+}
+
+.header-action:hover {
+  color: #f28c28;
+}
+
+/* Recherche */
+.search {
+  background: #123d63;
+}
+
+.search input,
+.search select {
+  background: #123d63;
+  color: #ffffff;
+}
+
+.search input::placeholder {
+  color: #c2d0df;
+}
+
+/* Menu principal */
+.main-nav {
+  background: #061d35;
+  border-top: 1px solid var(--border);
+  border-bottom: 2px solid #f28c28;
+}
+
+.nav-inner a {
+  color: #ffffff;
+  transition: .2s ease;
+}
+
+.nav-inner a:hover,
+.nav-inner a:focus-visible {
+  color: #f28c28;
+}
+
+/* Sections et cartes */
+.section,
+.panel,
+.category-panel,
+.welcome-card,
+.product-card,
+.supplier-card,
+.cart-item,
+.order-card,
+.logistics-card,
+.finance-card {
+  background: #092746;
+  color: #ffffff;
+  border-color: var(--border);
+  box-shadow: 0 8px 24px rgba(0,0,0,.18);
+}
+
+.section-heading h2,
+.category-panel h2,
+.panel h3,
+.product-card h3,
+.supplier-card h3,
+.welcome-card h3 {
+  color: #ffffff;
+}
+
+.section-heading p,
+.panel p,
+.supplier-card p,
+.welcome-card p {
+  color: #c2d0df;
+}
+
+/* Formulaires */
+.form-box label {
+  color: #ffffff;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea,
+.catalogue-toolbar select {
+  background: #123d63;
+  color: #ffffff;
+  border-color: var(--border);
+}
+
+.form-box input::placeholder,
+.form-box textarea::placeholder {
+  color: #c2d0df;
+}
+
+/* Catégories et filtres */
+#categoryList a,
+#categoryList button {
+  color: #ffffff;
+  border-color: var(--border);
+}
+
+#categoryList a:hover,
+#categoryList button:hover {
+  color: #f28c28;
+  background: #123d63;
+}
+
+.catalogue-toolbar {
+  background: #123d63;
+  border-color: var(--border);
+}
+
+.catalogue-toolbar label {
+  color: #ffffff;
+}
+
+/* Tableaux */
+table {
+  background: #092746;
+  color: #ffffff;
+}
+
+th {
+  background: #123d63;
+  color: #ffffff;
+}
+
+td {
+  border-color: var(--border);
+}
+
+tr:hover td {
+  background: #123d63;
+}
+
+/* Menu mobile */
+@media (max-width: 560px) {
+  .mobile-menu-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 8px;
+    background: #123d63;
+    color: #ffffff;
+    font-size: 22px;
+  }
+
+  /* Correction du décalage entre app.js et style.css */
+  .main-nav.open,
+  .main-nav.mobile-open {
+    display: block;
+    background: #061d35;
+  }
+
+  .main-nav.open .nav-inner,
+  .main-nav.mobile-open .nav-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 3%;
+  }
+
+  .main-nav.open .nav-inner a,
+  .main-nav.mobile-open .nav-inner a {
+    padding: 13px 12px;
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255,255,255,.14);
+  }
+
+  .main-nav.open .nav-inner a:hover,
+  .main-nav.mobile-open .nav-inner a:hover {
+    color: #f28c28;
+    background: #123d63;
+  }
+}
+
+/* Boutons : orange officiel conservé */
+.search button,
+.product-card button,
+.primary-button {
+  background: #f28c28;
+}
+
+.search button:hover,
+.product-card button:hover,
+.primary-button:hover {
+  background: #df7412;
+}
+
+/* Navigation mobile basse */
+.mobile-bottom-nav {
+  background: #061d35;
+  border-top: 2px solid #f28c28;
+}
+
+.mobile-bottom-nav a {
+  color: #ffffff;
+}
+
+.mobile-bottom-nav a:hover {
+  color: #f28c28;
+}
