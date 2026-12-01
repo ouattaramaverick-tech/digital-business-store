@@ -2186,3 +2186,140 @@ tr:hover td {
   background: #061d35 !important;
   color: #d9e4ee !important;
 }
+
+/* =====================================================
+   GLOBEXA — CORRECTION GÉNÉRALE DE LISIBILITÉ
+   Tous les textes : contraste et visibilité
+   ===================================================== */
+
+/* Couleurs générales */
+:root {
+  --text: #25364a;
+  --muted: #64748b;
+  --background: #f4f6f9;
+  --surface: #ffffff;
+  --border: #d8e0e9;
+}
+
+/* Textes ordinaires */
+body {
+  color: #25364a !important;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+p,
+li,
+label,
+small,
+.muted,
+.loading-text {
+  color: #526174;
+}
+
+/* Descriptions et informations des cartes */
+.panel p,
+.supplier-card p,
+.welcome-card p,
+.product-card p,
+.section p,
+.category-panel p {
+  color: #526174 !important;
+}
+
+/* Informations des boutiques et fournisseurs */
+.supplier-card,
+.supplier-card *,
+.store-card,
+.store-card *,
+.finance-card,
+.logistics-card,
+.order-card {
+  color: #25364a;
+}
+
+.supplier-card p,
+.store-card p {
+  color: #526174 !important;
+}
+
+/* Titres */
+h1, h2, h3, h4, h5, h6 {
+  color: #092746;
+}
+
+/* Bannière : conserver les textes blancs */
+.hero-banner,
+.hero-banner h1,
+.hero-banner h2,
+.hero-banner h3,
+.hero-banner p {
+  color: #ffffff !important;
+}
+
+.hero-banner .hero-label,
+.hero-banner small {
+  color: #ffbd70 !important;
+}
+
+/* Formulaires */
+.form-box label {
+  color: #25364a !important;
+}
+
+input,
+select,
+textarea {
+  color: #25364a !important;
+  background-color: #ffffff;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #718096 !important;
+  opacity: 1;
+}
+
+/* Statuts et badges */
+.status,
+.badge {
+  font-weight: 700;
+}
+
+/* Tableaux */
+th {
+  color: #092746 !important;
+}
+
+td {
+  color: #25364a !important;
+}
+
+/* Liens et boutons */
+a {
+  text-decoration: none;
+}
+
+button {
+  font-weight: 600;
+}
+
+/* Textes secondaires */
+.caption,
+.description,
+.product-meta,
+small {
+  color: #64748b !important;
+}
+
+/* Menus mobiles */
+.mobile-bottom-nav a,
+.mobile-bottom-nav a small {
+  color: #092746 !important;
+}
+
+/* Accessibilité : éviter les textes trop pâles */
+::selection {
+  background: #f28c28;
+  color: #ffffff;
+}
