@@ -2510,3 +2510,22 @@ main {
     text-shadow: none !important;
   }
 }
+
+/* GLOBEXA — Légère amélioration de la lisibilité */
+body {
+  font-size: 15.5px !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+p, li, label, input, select, textarea, td, th {
+  font-size: 1.03em;
+  line-height: 1.5;
+}
+
+small {
+  font-size: 13px !important;
+}
+
+h1, h2, h3, h4 {
+  line-height: 1.3;
+}
