@@ -2323,3 +2323,190 @@ small {
   background: #f28c28;
   color: #ffffff;
 }
+
+
+/* =====================================================
+   GLOBEXA — CORRECTION GLOBALE DE TOUS LES ÉCRITS
+   Texte foncé sur fond clair — contraste renforcé
+   ===================================================== */
+
+/* Couleur générale de tous les textes */
+body,
+#app,
+main {
+  color: #25364a !important;
+}
+
+/* Tous les éléments textuels de l'application */
+#app h1,
+#app h2,
+#app h3,
+#app h4,
+#app h5,
+#app h6,
+#app p,
+#app label,
+#app li,
+#app span,
+#app small,
+#app strong,
+#app em,
+#app td,
+#app th,
+#app dt,
+#app dd,
+#app figcaption,
+#app legend,
+#app summary {
+  color: #25364a !important;
+  opacity: 1 !important;
+}
+
+/* Textes secondaires et descriptions */
+#app p,
+#app small,
+#app .muted,
+#app .loading-text,
+#app .description,
+#app .product-meta {
+  color: #526174 !important;
+  opacity: 1 !important;
+}
+
+/* Titres */
+#app h1,
+#app h2,
+#app h3,
+#app h4,
+#app h5,
+#app h6 {
+  color: #092746 !important;
+  font-weight: 700;
+}
+
+/* Liens */
+#app a {
+  color: #092746 !important;
+  opacity: 1 !important;
+}
+
+/* Champs de saisie */
+#app input,
+#app select,
+#app textarea {
+  color: #25364a !important;
+  background-color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+#app input::placeholder,
+#app textarea::placeholder {
+  color: #718096 !important;
+  opacity: 1 !important;
+}
+
+/* Boutons */
+#app button {
+  opacity: 1 !important;
+}
+
+/* Cartes et panneaux */
+#app .section,
+#app .panel,
+#app .category-panel,
+#app .welcome-card,
+#app .product-card,
+#app .supplier-card,
+#app .store-card,
+#app .order-card,
+#app .cart-item,
+#app .finance-card,
+#app .logistics-card {
+  color: #25364a !important;
+}
+
+/* Tableaux */
+#app table,
+#app table td,
+#app table th {
+  color: #25364a !important;
+  opacity: 1 !important;
+}
+
+/* Bannière : texte blanc conservé */
+#app .hero-banner,
+#app .hero-banner h1,
+#app .hero-banner h2,
+#app .hero-banner h3,
+#app .hero-banner p,
+#app .hero-banner span,
+#app .hero-banner strong {
+  color: #ffffff !important;
+}
+
+#app .hero-banner .hero-label,
+#app .hero-banner small {
+  color: #ffbd70 !important;
+}
+
+/* Barre supérieure et navigation */
+#app .topbar,
+#app .topbar a,
+#app .main-nav,
+#app .main-nav a {
+  color: #ffffff !important;
+}
+
+/* Boutons à fond bleu ou orange */
+#app button.primary-button,
+#app button.secondary-button,
+#app .primary-button,
+#app .welcome-card a,
+#app .form-box button,
+#app #checkoutButton {
+  color: #ffffff !important;
+}
+
+/* Pied de page */
+#app .footer,
+#app .footer p,
+#app .footer a,
+#app .footer small {
+  color: #ffffff !important;
+}
+
+/* Navigation mobile */
+#app .mobile-bottom-nav,
+#app .mobile-bottom-nav a,
+#app .mobile-bottom-nav small {
+  color: #092746 !important;
+}
+
+/* Messages de notification */
+#app .toast {
+  color: #ffffff !important;
+}
+
+/* Arrière-plan des formulaires et panneaux */
+#app .panel,
+#app .section,
+#app .supplier-card,
+#app .welcome-card,
+#app .category-panel {
+  background-color: #ffffff;
+}
+
+/* Lisibilité sur téléphone */
+@media (max-width: 800px) {
+  #app h1,
+  #app h2,
+  #app h3,
+  #app p,
+  #app label,
+  #app span,
+  #app small,
+  #app strong {
+    opacity: 1 !important;
+    text-shadow: none !important;
+  }
+}
